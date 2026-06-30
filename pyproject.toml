@@ -1,0 +1,11 @@
+[project]
+name = "cpp-var"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.0.3",
+    "yfinance>=1.4.1",
+]
+
